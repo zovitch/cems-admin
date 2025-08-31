@@ -1,0 +1,26 @@
+[
+  { "id": "SHPROD-2024-01", "name": "SHPROD-2024-01 SMT" },
+  { "id": "SHPROD-2024-02", "name": "SHPROD-2024-02 Wave Soldering" },
+  { "id": "SHPROD-2024-03", "name": "SHPROD-2024-03 GDT Assembly" },
+  { "id": "SHPROD-2024-04", "name": "SHPROD-2024-04 GDT Brazing" },
+  { "id": "SHPROD-2024-05", "name": "SHPROD-2024-05 GDT Burning Sorting" },
+  { "id": "SHPROD-2024-06", "name": "SHPROD-2024-06 MOD Epoxy" },
+  { "id": "SHPROD-2024-07", "name": "SHPROD-2024-07 MOD Red Paint" },
+  {
+    "id": "SHPROD-2024-08",
+    "name": "SHPROD-2024-08 ENV machines and Building"
+  },
+  { "id": "SHPROD-2024-09", "name": "SHPROD-2024-09 Methods fixtures" },
+  { "id": "SHPROD-2024-10", "name": "SHPROD-2024-10 QD" },
+  { "id": "SHPROD-2024-11", "name": "SHPROD-2024-11 MOV Red Paint" },
+  {
+    "id": "SHPROD-2024-12",
+    "name": "SHPROD-2024-12 MK workshop(ink and laser)"
+  },
+  { "id": "SHPROD-2024-13", "name": "SHPROD-2024-13 Warehouse" },
+  { "id": "SHPROD-2024-14", "name": "SHPROD-2024-14 EHS" },
+  {
+    "id": "SHPROD-2024-15",
+    "name": "SHPROD-2024-15 Spare parts and small fixtures Production"
+  }
+]
